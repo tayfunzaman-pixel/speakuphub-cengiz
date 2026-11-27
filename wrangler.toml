@@ -1,0 +1,34 @@
+# Cloudflare deployment — CENGİZ SpeakUpHub (Compliance House account). Two environments, both EU-locked.
+#   test:       npx wrangler deploy --env test        → https://cengiz-test.speakuphub.app
+#   production: npx wrangler deploy --env production  → https://cengiz.speakuphub.app  (only with Tayfun's approval)
+# Data: D1 databases and R2 buckets were created with jurisdiction "eu" on 27.11.2026 (scripts/cloudflare-kur.command).
+main = "src/worker.js"
+compatibility_date = "2025-09-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[env.test]
+name = "speakuphub-cengiz-test"
+routes = [{ pattern = "cengiz-test.speakuphub.app", custom_domain = true }]
+[[env.test.d1_databases]]
+binding = "DB"
+database_name = "speakuphub-cengiz-test"
+database_id = "666996a7-1591-4969-a00c-e9e101df2cab"
+[[env.test.r2_buckets]]
+binding = "FILES"
+bucket_name = "speakuphub-cengiz-test-files"
+jurisdiction = "eu"
+
+[env.production]
+name = "speakuphub-cengiz"
+routes = [{ pattern = "cengiz.speakuphub.app", custom_domain = true }]
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "speakuphub-cengiz"
+database_id = "e82ba111-570a-4f11-98f9-79db9349114e"
+[[env.production.r2_buckets]]
+binding = "FILES"
+bucket_name = "speakuphub-cengiz-files"
+jurisdiction = "eu"

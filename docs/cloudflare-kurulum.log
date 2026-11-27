@@ -1,0 +1,98 @@
+== Fri 27 Nov 2026 17:43:04 +03 ==
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+
+added 77 packages, and audited 78 packages in 9s
+
+15 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+ ⛅️ wrangler 4.169.0
+────────────────────
+Getting User settings...
+👋 You are logged in with an OAuth Token, associated with the email tayfun.zaman@outlook.com.
+🔐 Credentials are stored in: /Users/tayfunzaman/Library/Preferences/.wrangler/config/default.toml
+┌────────────────────────────────────┬──────────────────────────────────┐
+│ Account Name                       │ Account ID                       │
+├────────────────────────────────────┼──────────────────────────────────┤
+│ Tayfun.zaman@outlook.com's Account │ 4a94955264cdf0a2dbe3db451b1eb25a │
+└────────────────────────────────────┴──────────────────────────────────┘
+🔓 Token Permissions:
+Scope (Access)
+- user (read)
+- offline_access 
+- k2.read 
+- k2.write 
+- account (read)
+- workers (write)
+- workers_kv (write)
+- workers_routes (write)
+- workers_scripts (write)
+- workers_tail (read)
+- d1 (write)
+- pages (write)
+- zone (read)
+- ssl_certs (write)
+- ai (write)
+- ai-search (write)
+- ai-search (run)
+- agent-memory (write)
+- queues (write)
+- pipelines (write)
+- secrets_store (write)
+- artifacts (write)
+- flagship (write)
+- containers (write)
+- cloudchamber (write)
+- connectivity (admin)
+- email_routing (write)
+- email_sending (write)
+- browser (write)
+- challenge-widgets.write 
+- billing (write)
+
+ ⛅️ wrangler 4.169.0
+────────────────────
+✅ Successfully created DB 'speakuphub-cengiz-test' in region EEUR
+Created your new D1 database.
+
+To access your new D1 Database in your Worker, add the following snippet to your configuration file:
+[[d1_databases]]
+binding = "speakuphub_cengiz_test"
+database_name = "speakuphub-cengiz-test"
+database_id = "666996a7-1591-4969-a00c-e9e101df2cab"
+
+
+ ⛅️ wrangler 4.169.0
+────────────────────
+✅ Successfully created DB 'speakuphub-cengiz' in region EEUR
+Created your new D1 database.
+
+To access your new D1 Database in your Worker, add the following snippet to your configuration file:
+[[d1_databases]]
+binding = "speakuphub_cengiz"
+database_name = "speakuphub-cengiz"
+database_id = "e82ba111-570a-4f11-98f9-79db9349114e"
+
+
+ ⛅️ wrangler 4.169.0
+────────────────────
+Creating bucket 'speakuphub-cengiz-test-files (eu)'...
+✅ Created bucket 'speakuphub-cengiz-test-files (eu)' with default storage class of Standard.
+To access your new R2 Bucket in your Worker, add the following snippet to your configuration file:
+[[r2_buckets]]
+bucket_name = "speakuphub-cengiz-test-files"
+binding = "speakuphub_cengiz_test_files"
+
+
+ ⛅️ wrangler 4.169.0
+────────────────────
+Creating bucket 'speakuphub-cengiz-files (eu)'...
+✅ Created bucket 'speakuphub-cengiz-files (eu)' with default storage class of Standard.
+To access your new R2 Bucket in your Worker, add the following snippet to your configuration file:
+[[r2_buckets]]
+bucket_name = "speakuphub-cengiz-files"
+binding = "speakuphub_cengiz_files"
+
+== bitti ==

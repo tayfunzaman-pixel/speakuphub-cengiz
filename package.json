@@ -1,0 +1,16 @@
+{
+  "name": "cengiz-speakuphub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CENGİZ SpeakUpHub — simplified speak-up line for Cengiz Holding, forked from ComplyHub II (Compliance House)",
+  "scripts": {
+    "start": "node server/local.js",
+    "dev:cf": "npx wrangler dev",
+    "deploy": "npx wrangler deploy",
+    "db:create": "npx wrangler d1 create cengiz-speakuphub"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.0"
+  }
+}
